@@ -1,0 +1,34 @@
+regional:
+  yaourt_pot: { top: 0.50, mid: 0.45, bottom: 0.05 }
+  brique_uht: { top: 0.50, mid: 0.45, bottom: 0.05 }
+adapt:
+  entropy_bottom_tau: 0.12
+  saliency_mid_tau: 0.60
+  rail_zero_bottom: true
+  ignore_bottom_max_ratio: 0.35
+size_floor:
+  yaourt_pot: { min_h_px: 300, min_w_px: 120, min_h_hard: 260 }
+  brique_uht: { min_h_px: 320, min_w_px: 120, min_h_hard: 280 }
+qc:
+  var_lap_tau: 150.0
+  glare_pct_tau: 0.06
+  relax_ratio: 0.9
+lattice:
+  period_tol: 0.15
+  rows_conf_min: 0.55
+kp_filter:
+  reject_horizontal_deg: 5.0
+  gms_enabled: true
+budget:
+  max_candidates: 5
+  kp_timeout_ms: 40
+  patch_hits_stop: 3
+exceptions:
+  low_info_bottom_weight: 0.25
+ocr:
+  x_height_min_px: 30
+  glare_px_max_ratio: 0.02
+  weight: 0.1
+posterior:
+  tau_by_family: { yaourt_pot: 0.78, brique_uht: 0.82 }
+  mode: "isotonic"

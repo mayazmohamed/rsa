@@ -1,0 +1,35 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MAYAZ RPS 3.0-r2 Engineer Console</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+<header class="p-3 bg-white shadow flex items-center gap-3">
+  <h1 class="font-semibold">MAYAZ RPS — Engineer Console</h1>
+  <label class="ml-6">API Base <input id="baseUrl" class="border p-1" value="http://localhost:8080"/></label>
+  <button id="saveCfg" class="ml-auto bg-blue-600 text-white px-3 py-1 rounded">Save Config</button>
+</header>
+<div class="flex">
+  <aside class="w-60 p-3 border-r bg-white">
+    <nav class="flex flex-col gap-2">
+      <a href="#/dashboard" class="text-blue-700">Dashboard</a>
+      <a href="#/datasets">Datasets</a>
+      <a href="#/enroll">Enrollment</a>
+      <a href="#/index">Index</a>
+      <a href="#/infer">Inference</a>
+      <a href="#/bench">Bench</a>
+      <a href="#/calibrate">Calibration</a>
+      <a href="#/admin">Admin</a>
+    </nav>
+  </aside>
+  <main class="flex-1 p-4">
+    <div id="content"></div>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

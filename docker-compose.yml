@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  api:
+    build:
+      context: .            # root
+      dockerfile: backend/Dockerfile
+    working_dir: /app/backend
+    command: ["python", "-m", "scripts.run_server"]   # <-- module mode
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./backend/data:/data
+  web:
+    build: ./frontend
+    ports: ["8088:80"]
+    depends_on: [api]

@@ -1,0 +1,194 @@
+{
+  "TREE.txt": {
+    "sha256": "ec0aa5b9fff4305524ddd85f1e8739b4814d161a51bb9d9f31617ad54cfb61c6",
+    "bytes": 1272
+  },
+  "backend/Dockerfile": {
+    "sha256": "36a4f0178aa67f7edf525cd5b29d0a09214e9409d5c64a9f2440eada7a7ae407",
+    "bytes": 330
+  },
+  "backend/Makefile": {
+    "sha256": "8c073a26452db01f73ef9bb9fc5c67dd65069356fc7b001505b579700bebfc34",
+    "bytes": 70
+  },
+  "backend/config/defaults.yaml": {
+    "sha256": "7c04608c0e1021812bb00e5ae431e25f50ea3afa1b856bade9726f1a810c94d3",
+    "bytes": 814
+  },
+  "backend/config/weights_sku_family.yaml": {
+    "sha256": "47db38f895d588b7afd58991099fd6b8cc80b81748dafb25103932f7e6d43407",
+    "bytes": 124
+  },
+  "backend/requirements.txt": {
+    "sha256": "d8eeb7be70624b623f3bd96e5a2ce240f90cbbb61e295d4c08ed666a8233fcf2",
+    "bytes": 223
+  },
+  "backend/rps/__init__.py": {
+    "sha256": "75ad4f4c2943325f88064ad2beae890b59674be2bf0404b30afc5584dc4de4bb",
+    "bytes": 13
+  },
+  "backend/rps/config.py": {
+    "sha256": "4d9c9c161115693104e9b6927d8e1e467c451164364b18df5713d4f4c8540077",
+    "bytes": 119
+  },
+  "backend/rps/descriptors/barcode.py": {
+    "sha256": "689092407fb8770c9c668d6df66c5684559118fff5e0b783b9d272f7cf957fea",
+    "bytes": 53
+  },
+  "backend/rps/descriptors/color.py": {
+    "sha256": "222e09c7a15b64a6afbf638bcda5150d5b0cd1e7300702093cd1b1d586125328",
+    "bytes": 2258
+  },
+  "backend/rps/descriptors/keypoints.py": {
+    "sha256": "d70a45fc9f83d8519cb4ceb0478ec4f51655ede410a3434d03d1d1aaf3c59b9e",
+    "bytes": 2211
+  },
+  "backend/rps/descriptors/layout.py": {
+    "sha256": "6a705dd2c6330d34cd1e6a82fa451d669a4a10f6a6c0e59c712e8df4b5776648",
+    "bytes": 455
+  },
+  "backend/rps/descriptors/logo_ocr.py": {
+    "sha256": "030df5ebab1441c3d04112e30208c515aba9c5ae90bceaf68162780c0b197993",
+    "bytes": 302
+  },
+  "backend/rps/descriptors/shape.py": {
+    "sha256": "ef5d5bb2d721228192798d040f0c80e31df6b158e5c547ec2eed902a2c18e858",
+    "bytes": 461
+  },
+  "backend/rps/descriptors/texture.py": {
+    "sha256": "2a5aaa9783183d0ab9b0f40ec7086bde5f0ad43124fccadfb2320ec067ab4764",
+    "bytes": 403
+  },
+  "backend/rps/embed/__init__.py": {
+    "sha256": "6b85d718f3f473e58907f208576e733ade2bada6c97d37b4941b0f26803a2278",
+    "bytes": 14
+  },
+  "backend/rps/embed/clip_siglip.py": {
+    "sha256": "149179aca0d2cc29f522d791a287d8e949767cfade7711fa77308762ce7ad070",
+    "bytes": 179
+  },
+  "backend/rps/embed/dino.py": {
+    "sha256": "3bb383be044675f0b3045837ad7856c6277193f5e91e1bc5502dd68322f05fe0",
+    "bytes": 473
+  },
+  "backend/rps/faiss_index.py": {
+    "sha256": "a0467e7a7c1f7190db92707018b1bd43068e9ee3071360d3198720cc28406bd1",
+    "bytes": 932
+  },
+  "backend/rps/merge.py": {
+    "sha256": "5faafa069f9b98a90d8606278eae39e3e76460a4e85d853c9c7559b3bc58da94",
+    "bytes": 814
+  },
+  "backend/rps/metrics.py": {
+    "sha256": "cee48c19f18a856f0668901af193c0fdaa1a853843f46e07a4152d0ea9fca418",
+    "bytes": 172
+  },
+  "backend/rps/openset.py": {
+    "sha256": "1d6cf578a307a43521cd1ba2a279b239f6882ef3c1dfac599f91d3bbb9cf5221",
+    "bytes": 77
+  },
+  "backend/rps/pipeline_enroll.py": {
+    "sha256": "f697e3b72d6684c64c62e1c8908b5d93a19eeb3ed8fbe50d8808e3707ae6caa5",
+    "bytes": 253
+  },
+  "backend/rps/pipeline_infer.py": {
+    "sha256": "e236b3d7bd47685a66d404427f2fd141438d5bd6194e66b8ac84bb1f5c002410",
+    "bytes": 4924
+  },
+  "backend/rps/preprocess.py": {
+    "sha256": "c2f694ca14b77b027f5ad10b6c2f3d005055b4deefa24d02bbf2303b317588d9",
+    "bytes": 2428
+  },
+  "backend/rps/qc.py": {
+    "sha256": "be599a62d1e2a82332eb72f1a9b5ff84e0c6c831fac80a4408b24daf82f00491",
+    "bytes": 542
+  },
+  "backend/rps/scoring.py": {
+    "sha256": "089a55fa0ed8f002bbb1e5a9af3498fb6c444cc37edcf6470ecc2a1b77dfb08e",
+    "bytes": 234
+  },
+  "backend/rps/signature.py": {
+    "sha256": "fdefb280fe93648ef798cf16079071a3f919e9c1461d94205c77307af3fb6961",
+    "bytes": 498
+  },
+  "backend/rps/utils_img.py": {
+    "sha256": "64709b01bdd9495d5b37dcb2661b8b63b939c8b7bb590780d9dfa6e95fa7c026",
+    "bytes": 525
+  },
+  "backend/rps/utils_mask.py": {
+    "sha256": "74c0930c4ef5cd4c2203099685e2a305f8bc2e8e2c95ab7e1ac4742208d24c46",
+    "bytes": 356
+  },
+  "backend/scripts/run_server.py": {
+    "sha256": "de499d316f3d7fbf0491b1115af18b5ae80ec107a4a618380fcca16c42d76486",
+    "bytes": 148
+  },
+  "backend/scripts/selftest.py": {
+    "sha256": "103aaebbbee31554ac8247d73326b45584acc6351d558c0a12347aeec54238ef",
+    "bytes": 1973
+  },
+  "backend/server/api_models.py": {
+    "sha256": "b06780c84ffd345a1c34f23f141ac78e17cc91e2c4d07f5822554586dc9f8a99",
+    "bytes": 462
+  },
+  "backend/server/auth.py": {
+    "sha256": "539a165b9e907074d95dc11f25363e1ed45f6e6e53f8a1736a19c4d0a576126c",
+    "bytes": 175
+  },
+  "backend/server/deps.py": {
+    "sha256": "4e4c1274fc11a054b0ec00fd70b926e35f9767ca27d5c0b8d868009a871c688a",
+    "bytes": 1217
+  },
+  "backend/server/main.py": {
+    "sha256": "9c47115063f9c7d2700e868c57eb1622f4a6438014a137c54391ca5aa7bca9c9",
+    "bytes": 7839
+  },
+  "backend/server/pHash.py": {
+    "sha256": "ea5fc3b2eb6405dfae51bb651a5c5b5d4fee0cc270b3d518cac1d8c0f1738552",
+    "bytes": 363
+  },
+  "backend/static/overlay/glare.png": {
+    "sha256": "423ede04d7dfd76beef25e07eddec4f6b68230fea4af40553090b195da079335",
+    "bytes": 748
+  },
+  "backend/static/overlay/mullion.png": {
+    "sha256": "0de86996803610a835c11a954cf9ac3ec56a035027aea11ce7c61287ba153bd3",
+    "bytes": 733
+  },
+  "backend/static/overlay/rail.png": {
+    "sha256": "4859b827e25b7ebb78c2a906a6788ee8dca532508698fa7518069773e2334452",
+    "bytes": 709
+  },
+  "backend/tests/test_adaptive_weights.py": {
+    "sha256": "97ee8d9b059ed1522c82aeb3f3a3a4414d34ffda888eec264ea1981ca6595d6b",
+    "bytes": 376
+  },
+  "backend/tests/test_row_split.py": {
+    "sha256": "02e28c27f0b21811b69bd59cfe6e81e7c59291826bbc86722f7181dc1f5e93dd",
+    "bytes": 395
+  },
+  "docker-compose.yml": {
+    "sha256": "5265f099d3245a90fffb4105b7ef71f4d2bacd04c72b388270030a5096fab791",
+    "bytes": 235
+  },
+  "docs/README.md": {
+    "sha256": "3180a3920564a7d1441571c34891d197f21c7f6c71c932ff2990981f24404d30",
+    "bytes": 425
+  },
+  "frontend/Dockerfile": {
+    "sha256": "30b5ba9534f0568ff9eb6769281120adc8ed49827cccf5ed436e47e6b29d8b13",
+    "bytes": 92
+  },
+  "frontend/assets/app.js": {
+    "sha256": "c62c3009cbd1c3b707c9a299935c63ed1ab43a57d838491d09d392f46e3c2e6e",
+    "bytes": 6354
+  },
+  "frontend/index.html": {
+    "sha256": "0724b162eea529b27b2bba0017d892725f0f1e0b31756f3caab7f12b44fefc91",
+    "bytes": 1220
+  },
+  "frontend/nginx.conf": {
+    "sha256": "a7899c91d4ab4e472528be8b9b0812c3d3cce8fcb88748c234ac11590f34a62b",
+    "bytes": 209
+  }
+}
